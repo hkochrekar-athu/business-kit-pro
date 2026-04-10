@@ -1,0 +1,255 @@
+{
+  "version": "0.4",
+  "title": "Business Pro - Portfolio",
+  "type": "page",
+  "content": [
+    {
+      "id": "portfolio-hero",
+      "elType": "section",
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#0d0f14",
+        "background_color_b": "#1a1f2e",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "40",
+          "bottom": "80",
+          "left": "40"
+        }
+      },
+      "elements": [
+        {
+          "id": "portfolio-intro",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "portfolio-label",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "OUR WORK",
+                "html_tag": "p",
+                "typography_font_family": "Space Mono",
+                "text_color": "#c9a84c",
+                "align": "center"
+              }
+            },
+            {
+              "id": "portfolio-headline",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Projects We're<br/><em>Proud Of</em>",
+                "html_tag": "h1",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "52"
+                },
+                "text_color": "#f7f5f0",
+                "align": "center"
+              }
+            },
+            {
+              "id": "portfolio-desc",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "A curated selection of our recent work. Each project represents our commitment to design excellence and client success.",
+                "text_color": "rgba(247,245,240,0.6)",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "filter-section",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#1a1f2e",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "40",
+          "bottom": "40",
+          "left": "40"
+        }
+      },
+      "elements": [
+        {
+          "id": "filters",
+          "elType": "column",
+          "settings": {
+            "width": "100"
+          },
+          "elements": [
+            {
+              "id": "filter-buttons",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "All  •  Web Design  •  Branding  •  E-commerce  •  Mobile",
+                "html_tag": "p",
+                "typography_font_family": "Space Mono",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "13"
+                },
+                "text_color": "#c9a84c",
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portfolio-grid",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#1a1f2e",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "40",
+          "bottom": "100",
+          "left": "40"
+        }
+      },
+      "elements": [
+        {
+          "id": "project-1",
+          "elType": "column",
+          "settings": {
+            "width": "50"
+          },
+          "elements": [
+            {
+              "id": "project-image-1",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://via.placeholder.com/600x400/1a1f2e/c9a84c?text=TechStart+Website"
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "size": "8"
+                }
+              }
+            },
+            {
+              "id": "project-category-1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "WEB DESIGN",
+                "html_tag": "p",
+                "typography_font_family": "Space Mono",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "11"
+                },
+                "text_color": "#c9a84c"
+              }
+            },
+            {
+              "id": "project-title-1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "TechStart Corporate Site",
+                "html_tag": "h3",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "28"
+                },
+                "text_color": "#f7f5f0"
+              }
+            },
+            {
+              "id": "project-desc-1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "A modern, professional website for a B2B technology company with custom integrations and lead generation focus.",
+                "text_color": "rgba(247,245,240,0.5)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "project-2",
+          "elType": "column",
+          "settings": {
+            "width": "50"
+          },
+          "elements": [
+            {
+              "id": "project-image-2",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://via.placeholder.com/600x400/1a1f2e/7a9e7e?text=GreenLeaf+Branding"
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "size": "8"
+                }
+              }
+            },
+            {
+              "id": "project-category-2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "BRANDING",
+                "html_tag": "p",
+                "typography_font_family": "Space Mono",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "11"
+                },
+                "text_color": "#c9a84c"
+              }
+            },
+            {
+              "id": "project-title-2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "GreenLeaf Brand Identity",
+                "html_tag": "h3",
+                "typography_font_family": "Playfair Display",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "28"
+                },
+                "text_color": "#f7f5f0"
+              }
+            },
+            {
+              "id": "project-desc-2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "Complete brand identity package for an eco-friendly products startup, including logo, packaging, and marketing materials.",
+                "text_color": "rgba(247,245,240,0.5)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
